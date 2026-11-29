@@ -66,6 +66,7 @@ public class BankAccount {
         BankAccount b = new BankAccount("123456789102", "Sathwik", 2000);
 
         b.displayDetails();
+        
 
         Scanner sc = new Scanner(System.in);
 
